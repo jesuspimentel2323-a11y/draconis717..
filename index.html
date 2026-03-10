@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Draconis717</title>
+  <style>
+    body {
+      background: black;
+      color: #00ff00;
+      font-family: 'Courier New', monospace;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    pre {
+      line-height: 10px;
+      font-size: 10px;
+      white-space: pre;
+      text-align: left;
+    }
+    .glitch {
+      animation: flicker 4s infinite;
+    }
+    @keyframes flicker {
+      0%,100%{opacity:1;}
+      50%{opacity:0.3;}
+    }
+
+
+
+    .hide {
+      color: black;
+      font-size: 20px;
+
+    }
+
+    .e {
+      font-size: 50px;
+    color: #00ff00;
+    font-size: 45px
+    }
+  </style>
+</head>
+<body>
+<h1 class="hide">https://docs.google.com/document/d/15kCQ1QtsSo2CQowLyqi8EBj78eQGSuSZ88DxBKIjDPs/edit?tab=t.0</h1>
+<h1 class="e">DRACONIS717</h1>
+
+
+
+
+
+<!-- Dragón en 0 y 1 -->
+<pre class="neon">
+                                                                                                                          
+                                                                                                                          
+                       @@@@@@@@@@@@@@@@@                                                                                  
+       3                                @@@@@@@@@@@@@                                                                      
+                                                @@@@@@@@@                                                                 
+                                                       @@@@@@@                                                            
+                                                            @@@@@                                                         
+                                    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@                                                         
+                    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                                                         
+          @@@@@@@@@ @                                        @@@@                                                         
+                                                 @@@@@@@@@@@@@@@                                                         
+                                           @@@@@@@@@@@@         @@              @@                                        
+                            7        @@@@@@@                     @@@                @@                                    
+                                @@@@@                            @@@@@@@                @@                                
+                            @@@@@                                 @@@@@@@@@@@@@@@@@       @@@                             
+                        @@@@                                     @@@@@@@@@@@@@@@@@@@@@@@     @@                           
+                     @@                                        @@@@@@@@         @@@@@@@@@@@@   @@@                        
+                 @@                                          @@@@@@                    @@@@@@@@@@ @@                      
+                                                            @@@@@@                         @@@@@@@                        
+                                                           @@@@@                               @@@@@@@@                   
+                                                          @@@@@                                  @@@@@@@                  
+                                                         @@@@@                                   @@@@@@@@                 
+                                                         @@@@@                                       @@@@@                
+                                                         @@@@@                                         @@@@@@             
+                                                         @@@@@                                           @@@              
+                                                          @@@@@                                                           
+     7                                                     @@@@@@                                                          
+                                                           @@@@@@                                                         
+         9                                                    @@@@@@                                                       
+                                                              @@@@@@@@                                                    
+                                                                 @@@@@@@@@@@@                                             
+                                                                    @@@@@@@@@@@@@@@@@@@@@@                                
+                                                                          @@@@@@@@@@@@@@@@@@@@@@@@                        
+                                                                                       @@@@@@@@@@@@@@@@                   
+                                                                                            @@@@@@   @@@@@@               
+                                                                                               @@@@@     @@@@@            
+                                                                                                 @@@@@      @@@@          
+                                              0                                                    @@@@@        @@         
+                                                                                                     @@@@       @@@       
+                                                                                                      @@@@        @@      
+                                                                                                        @@@        @@     
+                                                                                                         @@@         @    
+                                                                                                           @@@       @    
+                                                                                       8                   @@@        @   
+                                                                                                             @@           
+                                                                                                             @@@          
+                                                                                                              @@          
+                                                                                                               @@         
+                                                                                                               @@         
+                                 0                                                                               @         
+                                                7                                                                @@        
+                                                                                                                          
+                                                                                                                          
+</pre>
+ 
+                                                                        <p>What is the secret of the dragon?</p>
+
+ <div>
+ <input type="password" id="password" placeholder="Enter the key">
+  <button id="checkBtn">Try</button>
+  <span class="message" id="message"></span>
+</div>
+
+<script>
+const input = document.getElementById('password');
+const button = document.getElementById('checkBtn');
+const message = document.getElementById('message');
+
+const correctPassword = "70809773"; 
+
+button.addEventListener('click', () => {
+  const value = input.value.trim();
+
+  if(value === "") {
+  
+    message.style.display = "none";
+    return;
+  }
+
+  if(value === correctPassword){
+    message.textContent = "Something is hidding";
+    message.classList.remove('wrong');
+    message.classList.add('correct');
+    message.style.display = "inline";
+  } else {
+    message.textContent = "Wrong key";
+    message.classList.remove('correct');
+    message.classList.add('wrong');
+    message.style.display = "inline";
+  }
+});
+  </script>
+
+
+</body>
+</html>
